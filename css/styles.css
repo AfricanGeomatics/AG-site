@@ -26,6 +26,12 @@ h2{
 	/*padding-left:3rem;
 	padding-right:3rem;*/
 }
+/* Topographic Maps page – section headings */
+.topographic-maps-page h2 {
+    color: #324b65;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
 
 h3,h4{
 	color: #324b65;
